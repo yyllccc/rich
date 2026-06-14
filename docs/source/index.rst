@@ -19,6 +19,7 @@ Welcome to Rich's documentation!
    pretty.rst
    logging.rst
    traceback.rst
+   logging_best_practices.rst
    prompt.rst
 
    columns.rst

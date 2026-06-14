@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(PYTHONPATH=. python _logtest_tmp.py)",
+      "Bash(echo \"EXIT=$?\")",
+      "Bash(rm -f _logtest_tmp.py)"
+    ]
+  }
+}
