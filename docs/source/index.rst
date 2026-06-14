@@ -18,6 +18,7 @@ Welcome to Rich's documentation!
    highlighting.rst
    pretty.rst
    logging.rst
+   logging_best_practices.rst
    traceback.rst
    prompt.rst
 

@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//home/user/**)",
+      "Read(//home/**)",
+      "Read(//f//**)",
+      "Bash(python:*)",
+      "Bash(pip install:*)"
+    ]
+  }
+}
